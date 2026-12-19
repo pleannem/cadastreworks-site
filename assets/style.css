@@ -118,11 +118,11 @@ dl.facts dd{margin:0}
 
 /* Grey colour option, shown with ?theme=grey */
 html.grey{
-  --paper:#e7e7e6;
-  --paper-2:#d8d8d7;
-  --ink:#1c1c1c;
-  --ink-soft:#555555;
-  --line:#c2c2c1;
+  --paper:#d6d6d6;
+  --paper-2:#c6c6c6;
+  --ink:#151515;
+  --ink-soft:#4a4a4a;
+  --line:#b3b3b3;
 }
-html.grey .site-header{background:rgba(231,231,230,.92)}
+html.grey .site-header{background:rgba(214,214,214,.94)}
 html.grey .cta p{color:#bdbdbd}
