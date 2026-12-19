@@ -116,13 +116,3 @@ dl.facts dd{margin:0}
   .nav .btn{margin-top:16px;width:auto;border-bottom:none;padding:12px 20px}
 }
 
-/* Grey colour option, shown with ?theme=grey */
-html.grey{
-  --paper:#d6d6d6;
-  --paper-2:#c6c6c6;
-  --ink:#151515;
-  --ink-soft:#4a4a4a;
-  --line:#b3b3b3;
-}
-html.grey .site-header{background:rgba(214,214,214,.94)}
-html.grey .cta p{color:#bdbdbd}
