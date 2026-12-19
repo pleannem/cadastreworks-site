@@ -115,3 +115,14 @@ dl.facts dd{margin:0}
   .nav a{padding:12px 0;width:100%;border-bottom:1px solid var(--line)}
   .nav .btn{margin-top:16px;width:auto;border-bottom:none;padding:12px 20px}
 }
+
+/* Grey colour option, shown with ?theme=grey */
+html.grey{
+  --paper:#e7e7e6;
+  --paper-2:#d8d8d7;
+  --ink:#1c1c1c;
+  --ink-soft:#555555;
+  --line:#c2c2c1;
+}
+html.grey .site-header{background:rgba(231,231,230,.92)}
+html.grey .cta p{color:#bdbdbd}

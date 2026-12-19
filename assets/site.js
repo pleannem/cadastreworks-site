@@ -8,3 +8,7 @@
     els.forEach(function(e){io.observe(e);});
   } else {els.forEach(function(e){e.classList.add('in');});}
 })();
+(function(){
+  if(!document.documentElement.classList.contains('grey'))return;
+  document.querySelectorAll('a[href$=".html"]').forEach(function(a){a.href=a.getAttribute('href')+'?theme=grey';});
+})();
