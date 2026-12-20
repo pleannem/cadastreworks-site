@@ -133,7 +133,7 @@ dl.facts dd{margin:0}
 @media (max-width:600px){.steps.steps4{grid-template-columns:1fr}}
 
 /* Legal pages */
-.legal{max-width:46rem}
+.legal > *{max-width:46rem}
 .legal h2{font-size:1.5rem;margin:2.2em 0 .6em}
 .legal h2:first-child{margin-top:0}
 .legal p{color:var(--ink-soft)}
