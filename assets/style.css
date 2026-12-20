@@ -125,3 +125,6 @@ dl.facts dd{margin:0}
 .faq summary:after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--sans);font-size:1.4rem;color:var(--clay);transition:transform .2s ease}
 .faq details[open] summary:after{transform:rotate(45deg)}
 .faq details p{color:var(--ink-soft);margin:0 0 22px;max-width:40rem}
+.steps.steps4{grid-template-columns:repeat(4,1fr);gap:32px}
+@media (max-width:1000px){.steps.steps4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.steps.steps4{grid-template-columns:1fr}}
