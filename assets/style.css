@@ -118,13 +118,16 @@ dl.facts dd{margin:0}
 
 
 /* FAQ */
-.faq details{border-top:1px solid var(--line);padding:0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-family:var(--serif);font-size:1.25rem;position:relative}
+.faq{display:grid;gap:12px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:2px;transition:border-color .2s ease}
+.faq details[open]{border-color:var(--ink)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 52px 20px 22px;font-family:var(--serif);font-size:1.2rem;position:relative;display:flex;gap:16px;align-items:baseline}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--sans);font-size:1.4rem;color:var(--clay);transition:transform .2s ease}
+.faq .faq-num{font-family:var(--sans);font-size:.78rem;letter-spacing:.12em;color:var(--clay);flex:none}
+.faq summary:after{content:"+";position:absolute;right:20px;top:16px;font-family:var(--sans);font-size:1.4rem;color:var(--clay);transition:transform .2s ease}
 .faq details[open] summary:after{transform:rotate(45deg)}
-.faq details p{color:var(--ink-soft);margin:0 0 22px;max-width:40rem}
+.faq details p{color:var(--ink-soft);margin:0;padding:0 22px 22px 58px;max-width:44rem}
+@media (max-width:600px){.faq details p{padding-left:22px}}
 .steps.steps4{grid-template-columns:repeat(4,1fr);gap:32px}
 @media (max-width:1000px){.steps.steps4{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.steps.steps4{grid-template-columns:1fr}}
