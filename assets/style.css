@@ -116,3 +116,12 @@ dl.facts dd{margin:0}
   .nav .btn{margin-top:16px;width:auto;border-bottom:none;padding:12px 20px}
 }
 
+
+/* FAQ */
+.faq details{border-top:1px solid var(--line);padding:0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 36px 20px 0;font-family:var(--serif);font-size:1.25rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:4px;top:16px;font-family:var(--sans);font-size:1.4rem;color:var(--clay);transition:transform .2s ease}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-soft);margin:0 0 22px;max-width:40rem}
