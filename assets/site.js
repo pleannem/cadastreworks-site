@@ -17,3 +17,14 @@
     if(!a.hasAttribute('data-keep-label')){a.textContent=addr;}
   });
 })();
+(function(){
+  function rev(s){return s.split('').reverse().join('');}
+  document.querySelectorAll('button.js-copy').forEach(function(b){
+    var addr=rev(b.getAttribute('data-u'))+'@'+rev(b.getAttribute('data-d'));
+    b.addEventListener('click',function(){
+      function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy address';},2000);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(done,fallback);}else{fallback();}
+      function fallback(){var t=document.createElement('textarea');t.value=addr;t.setAttribute('readonly','');t.style.position='absolute';t.style.left='-9999px';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(t);}
+    });
+  });
+})();
